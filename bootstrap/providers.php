@@ -1,6 +1,9 @@
 <?php
 
+use App\Providers\AppServiceProvider;
+use Torann\GeoIP\GeoIPServiceProvider;
+
 return [
-    App\Providers\AppServiceProvider::class,
-    Torann\GeoIP\GeoIPServiceProvider::class,
+    AppServiceProvider::class,
+    GeoIPServiceProvider::class,
 ];
